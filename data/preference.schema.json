@@ -1,0 +1,510 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CineBench preference v2",
+  "description": "The left_source key maps visible A to the original CSV. Structured ratings are in CSV order. Free text may refer to on-screen A/B.",
+  "$defs": {
+    "pref": {
+      "enum": [
+        "A",
+        "B",
+        "same",
+        null
+      ]
+    },
+    "rating": {
+      "type": "object",
+      "properties": {
+        "A": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "B": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "minProperties": 1
+    }
+  },
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "cinebench.preference.v2"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^CB-[0-9]{3}$"
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "submitted": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "mode": {
+      "enum": [
+        "blind",
+        "previewed"
+      ]
+    },
+    "left_source": {
+      "enum": [
+        "A",
+        "B"
+      ]
+    },
+    "prompt": {
+      "type": "string"
+    },
+    "path_A": {
+      "type": "string"
+    },
+    "path_B": {
+      "type": "string"
+    },
+    "A_model": {
+      "type": "string"
+    },
+    "B_model": {
+      "type": "string"
+    },
+    "VQ": {
+      "$ref": "#/$defs/pref"
+    },
+    "MQ": {
+      "$ref": "#/$defs/pref"
+    },
+    "TA": {
+      "$ref": "#/$defs/pref"
+    },
+    "Overall": {
+      "enum": [
+        "A",
+        "B",
+        "same"
+      ]
+    },
+    "scores": {
+      "type": "object",
+      "properties": {
+        "clarity": {
+          "$ref": "#/$defs/rating"
+        },
+        "action": {
+          "$ref": "#/$defs/rating"
+        },
+        "identity": {
+          "$ref": "#/$defs/rating"
+        },
+        "continuity": {
+          "$ref": "#/$defs/rating"
+        },
+        "composition": {
+          "$ref": "#/$defs/rating"
+        },
+        "light": {
+          "$ref": "#/$defs/rating"
+        },
+        "color": {
+          "$ref": "#/$defs/rating"
+        },
+        "material": {
+          "$ref": "#/$defs/rating"
+        },
+        "style": {
+          "$ref": "#/$defs/rating"
+        },
+        "camera": {
+          "$ref": "#/$defs/rating"
+        },
+        "instruction": {
+          "$ref": "#/$defs/rating"
+        },
+        "form": {
+          "$ref": "#/$defs/rating"
+        },
+        "rhythm": {
+          "$ref": "#/$defs/rating"
+        },
+        "reveal": {
+          "$ref": "#/$defs/rating"
+        },
+        "emotion": {
+          "$ref": "#/$defs/rating"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "defects": {
+      "type": "object",
+      "properties": {
+        "A": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "关键区域失光",
+              "异常补光",
+              "色相漂移",
+              "材质失真",
+              "肢体异常",
+              "身份漂移",
+              "运镜偏离",
+              "时序闪烁",
+              "叙事遗漏",
+              "风格偏离"
+            ]
+          }
+        },
+        "B": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "关键区域失光",
+              "异常补光",
+              "色相漂移",
+              "材质失真",
+              "肢体异常",
+              "身份漂移",
+              "运镜偏离",
+              "时序闪烁",
+              "叙事遗漏",
+              "风格偏离"
+            ]
+          }
+        }
+      },
+      "required": [
+        "A",
+        "B"
+      ],
+      "additionalProperties": false
+    },
+    "note": {
+      "type": "string",
+      "maxLength": 1000
+    },
+    "caption": {
+      "type": "object",
+      "properties": {
+        "A": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "B": {
+          "type": "string",
+          "maxLength": 500
+        }
+      },
+      "required": [
+        "A",
+        "B"
+      ],
+      "additionalProperties": false
+    },
+    "seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 800,
+      "pattern": "\\S"
+    },
+    "confidence": {
+      "enum": [
+        1,
+        2,
+        3
+      ]
+    },
+    "fitness": {
+      "type": "object",
+      "properties": {
+        "A": {
+          "enum": [
+            "yes",
+            "no",
+            "hold"
+          ]
+        },
+        "B": {
+          "enum": [
+            "yes",
+            "no",
+            "hold"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "A",
+        "B"
+      ]
+    },
+    "tieReason": {
+      "enum": [
+        "both",
+        "neither",
+        "trade",
+        "close",
+        null
+      ]
+    },
+    "reflection": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "unsealed": {
+      "type": "boolean"
+    },
+    "featured": {
+      "type": "boolean"
+    },
+    "subTies": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "VQ": {
+          "enum": [
+            "both",
+            "neither",
+            "trade",
+            "close"
+          ]
+        },
+        "MQ": {
+          "enum": [
+            "both",
+            "neither",
+            "trade",
+            "close"
+          ]
+        },
+        "TA": {
+          "enum": [
+            "both",
+            "neither",
+            "trade",
+            "close"
+          ]
+        }
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "id",
+    "reviewer",
+    "submitted",
+    "mode",
+    "left_source",
+    "prompt",
+    "path_A",
+    "path_B",
+    "A_model",
+    "B_model",
+    "VQ",
+    "MQ",
+    "TA",
+    "Overall",
+    "scores",
+    "defects",
+    "note",
+    "caption",
+    "seconds",
+    "rationale",
+    "confidence",
+    "fitness",
+    "tieReason",
+    "reflection",
+    "unsealed",
+    "featured",
+    "subTies"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "Overall": {
+            "const": "same"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tieReason": {
+            "type": "string"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "tieReason": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "tieReason": {
+            "const": "both"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "fitness": {
+            "properties": {
+              "A": {
+                "const": "yes"
+              },
+              "B": {
+                "const": "yes"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "tieReason": {
+            "const": "neither"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "fitness": {
+            "properties": {
+              "A": {
+                "const": "no"
+              },
+              "B": {
+                "const": "no"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "unsealed": {
+            "const": false
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reflection": {
+            "const": ""
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "VQ": {
+            "const": "same"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "subTies": {
+            "required": [
+              "VQ"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "subTies": {
+            "not": {
+              "required": [
+                "VQ"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "MQ": {
+            "const": "same"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "subTies": {
+            "required": [
+              "MQ"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "subTies": {
+            "not": {
+              "required": [
+                "MQ"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "TA": {
+            "const": "same"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "subTies": {
+            "required": [
+              "TA"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "subTies": {
+            "not": {
+              "required": [
+                "TA"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

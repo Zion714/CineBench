@@ -1,0 +1,338 @@
+{
+  "CB-001": {
+    "source": 265,
+    "source_paths": [
+      "videos/kling/kling_00265.mp4",
+      "videos/kling1.5/kling1.5_00265.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "88165fecb875",
+      "ddcb57487930"
+    ]
+  },
+  "CB-002": {
+    "source": 232,
+    "source_paths": [
+      "videos/luma1.6/luma1.6_00232.mp4",
+      "videos/luma/luma_00232.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "991fcd3e464e",
+      "3c436e55b13d"
+    ]
+  },
+  "CB-003": {
+    "source": 235,
+    "source_paths": [
+      "videos/kling1.5/kling1.5_00235.mp4",
+      "videos/kling/kling_00235.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "07d38da8abc6",
+      "59d14c0cbb60"
+    ]
+  },
+  "CB-004": {
+    "source": 233,
+    "source_paths": [
+      "videos/luma1.6/luma1.6_00233.mp4",
+      "videos/luma/luma_00233.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "1e4cc13f2eb4",
+      "36dffbf7f693"
+    ]
+  },
+  "CB-005": {
+    "source": 125,
+    "source_paths": [
+      "videos/kling1.5/kling1.5_00125.mp4",
+      "videos/kling/kling_00125.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "bf7ec6e32782",
+      "09ec36a33046"
+    ]
+  },
+  "CB-006": {
+    "source": 266,
+    "source_paths": [
+      "videos/luma1.6/luma1.6_00266.mp4",
+      "videos/luma/luma_00266.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "9db046ca3179",
+      "63eedfbd004e"
+    ]
+  },
+  "CB-007": {
+    "source": 270,
+    "source_paths": [
+      "videos/kling1.5/kling1.5_00270.mp4",
+      "videos/kling/kling_00270.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "7de19a1df029",
+      "e8dba5877eb5"
+    ]
+  },
+  "CB-008": {
+    "source": 231,
+    "source_paths": [
+      "videos/luma1.6/luma1.6_00231.mp4",
+      "videos/luma/luma_00231.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "e77ef166570f",
+      "77bf7344c012"
+    ]
+  },
+  "CB-009": {
+    "source": 214,
+    "source_paths": [
+      "videos/kling1.5/kling1.5_00214.mp4",
+      "videos/kling/kling_00214.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "2516ed43f8cf",
+      "e0aea3ac9255"
+    ]
+  },
+  "CB-010": {
+    "source": 296,
+    "source_paths": [
+      "videos/luma1.6/luma1.6_00296.mp4",
+      "videos/luma/luma_00296.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "0a5ee6ec9299",
+      "e5c69d378072"
+    ]
+  },
+  "CB-011": {
+    "source": 300,
+    "source_paths": [
+      "videos/kling/kling_00300.mp4",
+      "videos/kling1.5/kling1.5_00300.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "fe44e1f7b66c",
+      "3a514863059e"
+    ]
+  },
+  "CB-012": {
+    "source": 465,
+    "source_paths": [
+      "videos/luma1.6/luma1.6_00465.mp4",
+      "videos/luma/luma_00465.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "b0dc1b62b021",
+      "3d15e6f819d7"
+    ]
+  },
+  "CB-013": {
+    "source": 265,
+    "source_paths": [
+      "videos/luma/luma_00265.mp4",
+      "videos/luma1.6/luma1.6_00265.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "771054483ffb",
+      "b7c3128a3d60"
+    ]
+  },
+  "CB-014": {
+    "source": 232,
+    "source_paths": [
+      "videos/kling1.5/kling1.5_00232.mp4",
+      "videos/kling/kling_00232.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "9f94f52f12ed",
+      "cf16e172e27f"
+    ]
+  },
+  "CB-015": {
+    "source": 235,
+    "source_paths": [
+      "videos/luma1.6/luma1.6_00235.mp4",
+      "videos/luma/luma_00235.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "dad276a72ba7",
+      "4cd43ed0c93f"
+    ]
+  },
+  "CB-016": {
+    "source": 233,
+    "source_paths": [
+      "videos/kling/kling_00233.mp4",
+      "videos/kling1.5/kling1.5_00233.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "a7945ef9cf96",
+      "26d6a28ae87c"
+    ]
+  },
+  "CB-017": {
+    "source": 125,
+    "source_paths": [
+      "videos/luma1.6/luma1.6_00125.mp4",
+      "videos/luma/luma_00125.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "da92b34c86c2",
+      "dc92a4fd9d4e"
+    ]
+  },
+  "CB-018": {
+    "source": 266,
+    "source_paths": [
+      "videos/kling/kling_00266.mp4",
+      "videos/kling1.5/kling1.5_00266.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "1af62f034fb7",
+      "8d777cee6dcb"
+    ]
+  },
+  "CB-019": {
+    "source": 270,
+    "source_paths": [
+      "videos/luma/luma_00270.mp4",
+      "videos/luma1.6/luma1.6_00270.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "1009f7a7aa61",
+      "ce321ad51335"
+    ]
+  },
+  "CB-020": {
+    "source": 231,
+    "source_paths": [
+      "videos/kling/kling_00231.mp4",
+      "videos/kling1.5/kling1.5_00231.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "aff265e2570c",
+      "a880032e8e92"
+    ]
+  },
+  "CB-021": {
+    "source": 214,
+    "source_paths": [
+      "videos/luma/luma_00214.mp4",
+      "videos/luma1.6/luma1.6_00214.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "1f2c0024b3f6",
+      "f69fcfd6fec8"
+    ]
+  },
+  "CB-022": {
+    "source": 296,
+    "source_paths": [
+      "videos/kling/kling_00296.mp4",
+      "videos/kling1.5/kling1.5_00296.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "595de9274366",
+      "5a444718eaae"
+    ]
+  },
+  "CB-023": {
+    "source": 300,
+    "source_paths": [
+      "videos/luma/luma_00300.mp4",
+      "videos/luma1.6/luma1.6_00300.mp4"
+    ],
+    "family": "Luma",
+    "base": "luma",
+    "candidate": "luma1.6",
+    "video_keys": [
+      "23b257b36d52",
+      "dc035fed50fb"
+    ]
+  },
+  "CB-024": {
+    "source": 465,
+    "source_paths": [
+      "videos/kling/kling_00465.mp4",
+      "videos/kling1.5/kling1.5_00465.mp4"
+    ],
+    "family": "Kling",
+    "base": "kling",
+    "candidate": "kling1.5",
+    "video_keys": [
+      "c0e3d34bc0bd",
+      "e3c43c4b2afe"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="离线对照 24 组生成视频，记录镜头证据、可用性与美学判断，检验静态图像评分的边界。"
+    />
+    <title>CineBench V2 · 视频美学评测</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <button class="brand" data-act="review">
+          <img src="logo.svg" width="35" alt="" />CineBench <span class="version">V2</span>
+        </button>
+        <nav id="nav" aria-label="工作区"></nav>
+        <div class="account" id="account"></div>
+      </div>
+    </header>
+    <main id="main"></main>
+    <dialog id="dialog"></dialog>
+    <div id="toast" role="status"></div>
+    <script src="data/snapshot.js"></script>
+    <script defer src="data/stills.js"></script>
+    <script src="core.js"></script>
+    <script src="ui.js"></script>
+    <script src="voice.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

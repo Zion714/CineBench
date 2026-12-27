@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.mp4 binary
+data/rewardbench.csv -text
+data/snapshot.js linguist-generated=true -diff
+data/stills.js linguist-generated=true -diff

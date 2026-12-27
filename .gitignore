@@ -1,0 +1,33 @@
+# Local review data and exported work
+*.jsonl
+*.ndjson
+cinebench-*.json
+CineBench-*.html
+exports/
+reports/
+scores.json
+playwright-report/
+test-results/
+*.zip
+
+# Authentication, developer environments, caches and weights
+.env
+.env.*
+*.key
+*.pem
+*.pt
+*.pth
+*.safetensors
+checkpoints/
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
